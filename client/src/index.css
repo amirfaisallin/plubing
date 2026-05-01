@@ -1,0 +1,21 @@
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --navy: #0a1628;
+  --blue: #1a3a6b;
+  --accent: #f4a500;
+  --accent2: #e85d04;
+  --white: #ffffff;
+  --light: #f0f4ff;
+  --gray: #8a9bb5;
+  --text: #1a2740;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--navy);
+  color: var(--white);
+  overflow-x: hidden;
+}
+
+html { scroll-behavior: smooth; }
